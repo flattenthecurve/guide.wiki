@@ -9,3 +9,17 @@ Here is a great guide on how to use the tool: https://docs.lokalise.com/en/artic
 The content is split into short sections to simplify the work and to enable multiple translators at once. We will use the English version as the master so that a scientific board can approve that content in an orderly fashion. The work will not finish once the initial translation is done, as there will be constant updates. 
 
 We are also onboarding scientists in each language so that they can review and confirm the accuracy of the translated content. We want this to be a de-centralized effort so that none is singlehandedly responsible for the final online content.
+
+# FAQ
+
+**There is a weird code in the content to translate (like {:.dont}, what do I do?**
+Just leave it as it is, don't translate what's inside.
+
+**How would I know if I completed our translation into German to an extent that it can be published?**
+Lokalise shows the % of completion and the "words to do" that are pending. 
+
+**When new content is available in English, how do I know what changed? I don't want to go through everything**
+When the original text in English changes, the translation is marked as "unverified". You can filter by "unverified" to see only what has changed and needs translations. Details here: https://docs.lokalise.com/en/articles/1400607-unverified-translations
+
+
+
