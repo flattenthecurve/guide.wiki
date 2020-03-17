@@ -11,10 +11,10 @@ These are the editorial guidelines for the Flatten the Curve website authors, ed
 1. FTC does not suggest people do anything illegal or against national health directives in their respective countries.
 1. FTC does not provide any direct medical advice.
 1. FTC volunteers adding new material or editing existing one on the website will:
-  1. check facts and statistics, identifying important caveats and limitations
-  1. validate the authenticity of documentary evidence and digital material
-  1. corroborate claims and allegations made by contributors
-  1. weigh, interpret and contextualise claims, including statistical claims.
+   1. check facts and statistics, identifying important caveats and limitations
+   1. validate the authenticity of documentary evidence and digital material
+   1. corroborate claims and allegations made by contributors
+   1. weigh, interpret and contextualise claims, including statistical claims.
 1. FTC always reports information that has a verified source.
 1. If a verified source is not available, experts or scientists making claims are asked to corroborate their evidence with data.
 1. FTC is reluctant to rely on a single source. If we do rely on a single source, it should be credible, and a named, on-the-record source is always preferable.
