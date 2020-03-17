@@ -3,7 +3,7 @@ Flatten the Curve is organized in several teams, each with one lead. Leads are r
 
 Coordination happens in a Slack group (fill out the [onboarding form](https://forms.gle/aPtMHFstGb5Dpod99) if you want to help).
 
-Teams might have more than one Slack channel to allow people to participate in the most relevant aspects of the conversation.
+Teams might have more than one Slack #channel to allow people to participate in the most relevant aspects of the conversation.
 
 # Strategy
 Goals and strategy for the collective effort
@@ -12,4 +12,14 @@ Lead: @jdelc
 * #target: defining goals and strategy
 * #outreach: operationalizing a PR and outreach strategy, getting credible endorsements.
 * #movement: developing tactics for influencing behaviour change, defining actions our communities can take so the effort is more all-encompassing 
+
+#Content
+Organize, curate, review and update content.
+
+Lead: @Scott Teesdale 
+
+Channel: 
+* #english-content: conversations on new updates, interesting articles, data sources, etc. 
+* #reviewers (private): relevant scientific domain knowledge required here. Scientific review and approval of content before it goes live. 
+
 
