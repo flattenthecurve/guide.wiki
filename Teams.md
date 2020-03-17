@@ -13,7 +13,7 @@ Lead: @jdelc
 * #outreach: operationalizing a PR and outreach strategy, getting credible endorsements.
 * #movement: developing tactics for influencing behaviour change, defining actions our communities can take so the effort is more all-encompassing 
 
-#Content
+# Content
 Organize, curate, review and update content.
 
 Lead: @Scott Teesdale 
@@ -21,5 +21,12 @@ Lead: @Scott Teesdale
 Channel: 
 * #english-content: conversations on new updates, interesting articles, data sources, etc. 
 * #reviewers (private): relevant scientific domain knowledge required here. Scientific review and approval of content before it goes live. 
+
+# Translation
+Translation and localization of content, one team per language.
+Leads: no leads for now, teams are self-organizing.
+
+* #translation-ops: questions on how to use the translation tools and the process to get new translations up.
+* #[language]-translators: conversations and coordinations on how to translate and localize that particular language.
 
 
