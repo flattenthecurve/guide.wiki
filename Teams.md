@@ -24,6 +24,7 @@ Channel:
 
 # Translation
 Translation and localization of content, one team per language.
+
 Leads: no leads for now, teams are self-organizing.
 
 * #translation-ops: questions on how to use the translation tools and the process to get new translations up.
@@ -51,9 +52,13 @@ Manages the servers, coding, and tech tools in general.
 
 Lead: @TBD
 
-* #website-ux: user experience, look and feel and interacion of the site
+* #website-ux: user experience, look and feel and interaction of the site
 * #development-and-code: software engineering 
 
+# Team leads
+The lead of each team is responsible for the coordination with the rest of the teams. When you have a cross-functional need, please ask your team lead to coordinate. 
+
+#team-leads(private): coordination of teams
 
 
 
