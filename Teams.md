@@ -5,6 +5,8 @@ Coordination happens in a Slack group (fill out the [onboarding form](https://fo
 
 Teams might have more than one Slack #channel to allow people to participate in the most relevant aspects of the conversation.
 
+You can join any open channel in which you think you can contribute or if you are interested to understand what's going on, but please allow leads to coordinate between teams.
+
 # Strategy
 Goals and strategy for the collective effort
 
