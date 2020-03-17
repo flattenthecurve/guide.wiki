@@ -44,7 +44,7 @@ Lead per language:
 # Volunteers Onboarding
 Takes requests from each team and find/recruit volunteers. Trains them and onboard them in their respective team.
 
-Lead: @TBD
+Lead: @Chelsea Robinson 
 
 * #orientation: come here for orientation of where to go, how to help and initial training.
 * #onboarding-coordinators: coordination of volunteers onboarding team
