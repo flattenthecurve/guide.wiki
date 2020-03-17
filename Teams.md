@@ -11,7 +11,7 @@ Goals and strategy for the collective effort
 Lead: @jdelc
 * #target: defining goals and strategy
 * #outreach: operationalizing a PR and outreach strategy, getting credible endorsements.
-* #movement: developing tactics for influencing behaviour change, defining actions our communities can take so the effort is more all-encompassing 
+* #movement: developing tactics for influencing behavior change, defining actions our communities can take so the effort is more all-encompassing 
 
 # Content
 Organize, curate, review and update content.
@@ -33,10 +33,27 @@ Leads: no leads for now, teams are self-organizing.
 Responsible for verifying the accuracy and scientific soundness of translated content before it is published;
 
 Lead per language:
-German: @Benjamin F. E. Lange 
-Spanish: @Moni Munoz-Torres 
+* German: @Benjamin F. E. Lange 
+* Spanish: @Moni Munoz-Torres 
 
 * #translation-verification(private): relevant scientific domain knowledge required here. Scientific review and approval of content before it goes live. 
+
+# Volunteers Onboarding
+Takes requests from each team and find/recruit volunteers. Trains them and onboard them in their respective team.
+
+Lead: @TBD
+
+* #orientation: come here for orientation of where to go, how to help and initial training.
+* #onboarding-coordinators: coordination of volunteers onboarding team
+
+# Tech Team
+Manages the servers, coding, and tech tools in general.
+
+Lead: @TBD
+
+* #website-ux: user experience, look and feel and interacion of the site
+* #development-and-code: software engineering 
+
 
 
 
