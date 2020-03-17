@@ -60,5 +60,9 @@ The lead of each team is responsible for the coordination with the rest of the t
 
 #team-leads(private): coordination of teams
 
+#Core
+The core team does not make decisions on strategy or content. Its responsibility is to define the processes and systems so that the rest of the teams can be effective. 
+
+Team: @chelsea, @anahi, @martin, @nico
 
 
