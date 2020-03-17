@@ -29,4 +29,14 @@ Leads: no leads for now, teams are self-organizing.
 * #translation-ops: questions on how to use the translation tools and the process to get new translations up.
 * #[language]-translators: conversations and coordinations on how to translate and localize that particular language.
 
+# Verification
+Responsible for verifying the accuracy and scientific soundness of translated content before it is published;
+
+Lead per language:
+German: @Benjamin F. E. Lange 
+Spanish: @Moni Munoz-Torres 
+
+* #translation-verification(private): relevant scientific domain knowledge required here. Scientific review and approval of content before it goes live. 
+
+
 
