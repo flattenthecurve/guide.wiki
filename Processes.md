@@ -1,0 +1,11 @@
+# Processes for getting things done
+This page describes the current processes we have defined to get things done. Please follow this as best as you can and if something is not clear or satisfactory, ask the relevant [team lead](https://github.com/flattenthecurve/guide/wiki/Teams)
+
+## Getting new content up
+1. Anybody can submit a content suggestion or change request via a ticket [here](https://github.com/flattenthecurve/guide/issues/new/choose)
+2. Volunteers can also join #english-content and suggest new content, please refer to our [editorial guidelines](https://github.com/flattenthecurve/guide/wiki/Editorial-Guidelines) before to speed up the process.
+3. [#Reviewers](https://github.com/flattenthecurve/guide/wiki/Teams#content) will pick-up the content from there and prioritize according to this [criteria](https://github.com/flattenthecurve/guide/wiki/Criteria-for-triaging-content-requests)
+4. [#Reviewers] will ask [#information-arch] where to add the content if it's not an existing section.
+5. [#Reviewers] can create or modify the content themselves ([instructions](https://github.com/flattenthecurve/guide/blob/master/CONTRIBUTING.md#how-to-suggest-an-update-or-change)) or ask the [Tech team](https://github.com/flattenthecurve/guide/wiki/Teams#tech-team) for help.
+6. Once the PR is ready to be merged, 2 #Reviewers are needed to approve it.
+7. When the PR is approved, deployment happens automatically to the live website and the new content is sent to [Localize for translation](https://github.com/flattenthecurve/guide/wiki/Content-translation).
