@@ -52,7 +52,7 @@ Lead: @Chelsea Robinson
 # Tech Team
 Manages the servers, coding, and tech tools in general.
 
-Lead: @TBD
+Lead: @Martin
 
 * #website-ux: user experience, look and feel and interaction of the site
 * #development-and-code: software engineering 
