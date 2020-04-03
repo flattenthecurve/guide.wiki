@@ -10,14 +10,16 @@ This page describes the current processes we have defined to get things done. Pl
 6. Once the PR is ready to be merged, 2 #Reviewers are needed to approve it.
 7. When the PR is approved, deployment happens automatically to the live website and the new content is sent to [Localize for translation](https://github.com/flattenthecurve/guide/wiki/Content-translation).
 
-## Adding content to RESOURCES page
-[Our resources page](http://flattenthecurve.com/resources) should act as a public repository of useful and interesting resources that we know of.
+## RESOURCES
+[Our resources page](http://flattenthecurve.com/resources) is a public repository of useful and interesting resources.
 
-Public can use [this form](https://forms.gle/2zi67brmMZ7byCvb8) to let us know about interesting content. When we receive new submission, we will get automatic notification in the Slack channel #resources.
+[Anybody can add resources using this form](https://forms.gle/2zi67brmMZ7byCvb8). The responses are stored in [this google sheet](https://docs.google.com/spreadsheets/d/1QSQgxceR8BL03qsR-GY8bw4tsdsx30kovU7wVXPUcxo/edit#gid=1585554843). If authors indicate that the resource complies with _FTC guidelines_, google apps script that runs on the spreadsheet (Tools > Script Editor) will automatically copy relevant fields to the [Approved Resources tab](https://docs.google.com/spreadsheets/d/1QSQgxceR8BL03qsR-GY8bw4tsdsx30kovU7wVXPUcxo/edit#gid=650653420) of the same sheet.
 
-At this point, human content reviewers should:
-1. [Open the spreadsheet](https://docs.google.com/spreadsheets/d/1QSQgxceR8BL03qsR-GY8bw4tsdsx30kovU7wVXPUcxo/edit) with the form submissions.
-2. Copy the relevant data to the _Approved Resources_ tab
-3. Manually run `_scripts/import_resources.sh` to regenerate contents of `_resources/`, prepare Pull request and have it approved and merged.
+The script will also notify slack channel #resources about the new submission.
 
-Steps (2) and (3) do not need to be coupled and can be performed by different individuals. We expect that eventually we will run (3) by automation.
+Once a day, github action [import-new-resources.yml](https://github.com/flattenthecurve/guide/blob/master/.github/workflows/import-new-resources.yml) runs [import_resources.py](https://github.com/flattenthecurve/guide/blob/master/_scripts/import_resources.py) script and generates pull request if changes to MD files under `_resources/` are detected. Simply approve this PR to integrate new resources to the website.
+
+### Operational instructions
+- If you need to prevent resources from being integrated you can clear the content of the *approved_by* column in the Approved Resources. `import_resources.py` will skip over these rows.
+- If you need to remove already integrated resource, make sure that it won't be picked up by `import_resources.py` by following the above step and then simply remove the offending md file from the repository.
+- If you need to manually add new resources, you can simply add rows to Approved Resources sheet.
