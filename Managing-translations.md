@@ -6,6 +6,8 @@ On every commit on the master branch, we upload the English texts automatically 
 
 # Update translations from lokalise
 
+There is now a [simple tool](https://ftc-lokalise-github.manas.dev/) that automates this part described below.
+
 To import all the translations from lokalise, run the following command in the root directory of this repository.
 
 $ ./import-translation.sh <LOKALISE_TOKEN>
